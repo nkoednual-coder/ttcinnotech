@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTC INNOTECH ENGINEERING | One Stop Solution Provider</title>
+    <meta name="description"
+        content="TTC Innotech Engineering - One Stop Solution Provider for industrial automation, robotics, PLC systems, and manufacturing solutions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+Thai:wght@300;400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <img src="images/ttc_logo.png" alt="TTC Innotech Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-main">TTC INNOTECH</span>
+                    <span class="logo-sub">ENGINEERING</span>
+                </div>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link" data-i18n="nav_home">หน้าแรก</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav_about">เกี่ยวกับเรา</a></li>
+                <li><a href="#solutions" class="nav-link" data-i18n="nav_solutions">โซลูชัน</a></li>
+                <li><a href="#services" class="nav-link" data-i18n="nav_services">บริการ</a></li>
+                <li><a href="#projects" class="nav-link" data-i18n="nav_projects">ผลงาน</a></li>
+                <li><a href="#partners" class="nav-link" data-i18n="nav_partners">พาร์ทเนอร์</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav_contact">ติดต่อ</a></li>
+            </ul>
+            <!-- Language Switcher -->
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="th" title="ภาษาไทย">🇹🇭 TH</button>
+                <button class="lang-btn" data-lang="en" title="English">🇬🇧 EN</button>
+                <button class="lang-btn" data-lang="ja" title="日本語">🇯🇵 JP</button>
+                <button class="lang-btn" data-lang="zh" title="中文">🇨🇳 CN</button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <img src="images/hero_banner.png" alt="Industrial Automation" class="hero-bg">
+        <div class="hero-content">
+            <div class="hero-badge" data-i18n="hero_badge">ONE STOP SOLUTION PROVIDER</div>
+            <h1 class="hero-title">TTC INNOTECH<br><span>ENGINEERING</span></h1>
+            <p class="hero-desc" data-i18n="hero_desc">เราเชี่ยวชาญในการพัฒนาระบบอัตโนมัติ
+                สำหรับกระบวนการผลิตในโรงงานอุตสาหกรรม
+                ทีมวิศวกรของเรามีความสามารถในการออกแบบและพัฒนาระบบที่ตอบโจทย์ความต้องการเฉพาะของลูกค้าแต่ละรายอย่างมีประสิทธิภาพสูงสุด
+            </p>
+            <div class="hero-btns">
+                <a href="#services" class="btn btn-primary" data-i18n="hero_btn_services">บริการของเรา</a>
+                <a href="#contact" class="btn btn-outline" data-i18n="hero_btn_contact">ติดต่อเรา</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About / One Stop Solution -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="about_tag">เกี่ยวกับเรา</span>
+                <h2 class="section-title" data-i18n="about_title">ONE STOP SOLUTION PROVIDER</h2>
+                <p class="section-subtitle" data-i18n="about_subtitle">เราเชี่ยวชาญในการพัฒนาระบบอัตโนมัติ
+                    สำหรับกระบวนการผลิตในโรงงานอุตสาหกรรม
+                    ทีมวิศวกรของเรามีความสามารถในการออกแบบและพัฒนาระบบที่ปรับแต่งให้ตรงตามความต้องการเฉพาะของลูกค้าแต่ละราย
+                    เพื่อประสิทธิภาพสูงสุด</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="images/about_us.png" alt="TTC Innotech Team">
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-cogs"></i></div>
+                        <div class="stat-number" data-count="500">0</div>
+                        <div class="stat-label" data-i18n="stat_projects">โครงการสำเร็จ</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-users"></i></div>
+                        <div class="stat-number" data-count="200">0</div>
+                        <div class="stat-label" data-i18n="stat_clients">ลูกค้าที่ไว้วางใจ</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-robot"></i></div>
+                        <div class="stat-number" data-count="50">0</div>
+                        <div class="stat-label" data-i18n="stat_engineers">วิศวกรผู้เชี่ยวชาญ</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-award"></i></div>
+                        <div class="stat-number" data-count="15">0</div>
+                        <div class="stat-label" data-i18n="stat_years">ปีแห่งประสบการณ์</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Solution -->
+    <section class="solutions" id="solutions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="solutions_tag">กระบวนการทำงาน</span>
+                <h2 class="section-title" data-i18n="solutions_title">Design Solution</h2>
+            </div>
+            <div class="solutions-timeline">
+                <div class="solution-step" data-aos="fade-up">
+                    <div class="step-number">01</div>
+                    <div class="step-icon"><i class="fas fa-drafting-compass"></i></div>
+                    <h3 data-i18n="step1_title">DESIGN SOLUTION</h3>
+                    <ul>
+                        <li data-i18n="step1_1">กำหนดความต้องการของลูกค้า</li>
+                        <li data-i18n="step1_2">สำรวจพื้นที่และวิเคราะห์กระบวนการ</li>
+                        <li data-i18n="step1_3">ออกแบบเชิงแนวคิด/จำลองกระบวนการ</li>
+                        <li data-i18n="step1_4">ศึกษาความเป็นไปได้เบื้องต้น</li>
+                        <li data-i18n="step1_5">เสนอราคา</li>
+                        <li data-i18n="step1_6">กระบวนการ BOI</li>
+                    </ul>
+                </div>
+                <div class="solution-step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-number">02</div>
+                    <div class="step-icon"><i class="fas fa-microchip"></i></div>
+                    <h3 data-i18n="step2_title">DETAILS ENGINEERING</h3>
+                    <ul>
+                        <li data-i18n="step2_1">ซอฟต์แวร์ออกแบบที่เหมาะสมที่สุด</li>
+                        <li data-i18n="step2_2">การวิเคราะห์ Finite Element</li>
+                    </ul>
+                </div>
+                <div class="solution-step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-number">03</div>
+                    <div class="step-icon"><i class="fas fa-tasks"></i></div>
+                    <h3 data-i18n="step3_title">PROJECT MANAGEMENT</h3>
+                    <ul>
+                        <li data-i18n="step3_1">BIM Project Management</li>
+                        <li data-i18n="step3_2">ERP</li>
+                    </ul>
+                </div>
+                <div class="solution-step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number">04</div>
+                    <div class="step-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <h3 data-i18n="step4_title">TRAINING</h3>
+                    <ul>
+                        <li data-i18n="step4_1">การฝึกอบรม Onsite</li>
+                        <li data-i18n="step4_2">การฝึกอบรม Online</li>
+                    </ul>
+                </div>
+                <div class="solution-step step-highlight" data-aos="fade-up" data-aos-delay="400">
+                    <div class="step-number">05</div>
+                    <div class="step-icon"><i class="fas fa-headset"></i></div>
+                    <h3 data-i18n="step5_title">AFTER SALE SERVICES</h3>
+                    <ul>
+                        <li data-i18n="step5_1">ระบบ Machine Monitoring</li>
+                        <li data-i18n="step5_2">บริการ 7/24 ชั่วโมง</li>
+                        <li data-i18n="step5_3">การจัดการอะไหล่</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="services_tag">บริการของเรา</span>
+                <h2 class="section-title" data-i18n="services_title">Our Services</h2>
+            </div>
+            <div class="services-grid">
+                <!-- Automotive & EV -->
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-img">
+                        <img src="images/automotive_solutions.png" alt="Automotive & EV Solutions">
+                        <div class="service-img-overlay">
+                            <span data-i18n="svc1_overlay">Automotive and EV Solutions</span>
+                        </div>
+                    </div>
+                    <div class="service-body">
+                        <h3 data-i18n="svc1_title">Automotive and EV Solutions</h3>
+                        <ul>
+                            <li data-i18n="svc1_1">Automotive Parts Assembly Line</li>
+                            <li data-i18n="svc1_2">CNC Auto Load</li>
+                            <li data-i18n="svc1_3">Welding & Painting Automation</li>
+                            <li data-i18n="svc1_4">Measuring & Test Automation</li>
+                            <li data-i18n="svc1_5">EV Battery Assembly Line</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- End of Line -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-img">
+                        <img src="images/endofline_solutions.png" alt="End of Lines Solution">
+                        <div class="service-img-overlay">
+                            <span data-i18n="svc2_overlay">Complete End of Lines Solution</span>
+                        </div>
+                    </div>
+                    <div class="service-body">
+                        <h3 data-i18n="svc2_title">Complete End of Lines Solution</h3>
+                        <ul>
+                            <li data-i18n="svc2_1">Complete Line</li>
+                            <li data-i18n="svc2_2">Automatic Packaging</li>
+                            <li data-i18n="svc2_3">Automatic Palletizing</li>
+                            <li data-i18n="svc2_4">Automatic De-palletizing</li>
+                            <li data-i18n="svc2_5">Sorting and Conveyor System</li>
+                            <li data-i18n="svc2_6">Automatic Packing and Filling</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Robot Application -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-img">
+                        <img src="images/robot_application.png" alt="Robot Application">
+                        <div class="service-img-overlay">
+                            <span data-i18n="svc3_overlay">Robot Application</span>
+                        </div>
+                    </div>
+                    <div class="service-body">
+                        <h3 data-i18n="svc3_title">Robot Application</h3>
+                        <ul>
+                            <li data-i18n="svc3_1">Robot Sealing Application</li>
+                            <li data-i18n="svc3_2">Robot Welding</li>
+                            <li data-i18n="svc3_3">Robot Load-Unload</li>
+                            <li data-i18n="svc3_4">Robot Tightening</li>
+                            <li data-i18n="svc3_5">Robot Palletizing / De-palletizing</li>
+                            <li data-i18n="svc3_6">Cobot</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Vision Solutions -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-img">
+                        <img src="images/vision_solutions.png" alt="Vision Solutions">
+                        <div class="service-img-overlay">
+                            <span data-i18n="svc4_overlay">Vision Solutions</span>
+                        </div>
+                    </div>
+                    <div class="service-body">
+                        <h3 data-i18n="svc4_title">Vision Solutions</h3>
+                        <ul>
+                            <li data-i18n="svc4_1">QC Inspection</li>
+                            <li data-i18n="svc4_2">Dimension Inspection</li>
+                            <li data-i18n="svc4_3">Counting System</li>
+                            <li data-i18n="svc4_4">Customized Inspection</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Experience -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="projects_tag">ผลงานของเรา</span>
+                <h2 class="section-title" data-i18n="projects_title">AUTOMATION PROJECT EXPERIENCE</h2>
+                <p class="section-subtitle" data-i18n="projects_subtitle">
+                    ทีมงานของเรามีประสบการณ์ในการพัฒนาระบบอัตโนมัติสำหรับการใช้งานในอุตสาหกรรมหลากหลายประเภท</p>
+            </div>
+            <div class="projects-content">
+                <div class="projects-image">
+                    <img src="images/project_experience.png" alt="Project Experience">
+                </div>
+                <div class="projects-list">
+                    <div class="project-item" data-aos="fade-left">
+                        <div class="project-icon"><i class="fas fa-industry"></i></div>
+                        <div class="project-info">
+                            <h4 data-i18n="proj1_title">Production Line Automation</h4>
+                            <p data-i18n="proj1_desc">
+                                ระบบอัตโนมัติที่ออกแบบมาเพื่อปรับปรุงประสิทธิภาพการผลิตและขั้นตอนการผลิต</p>
+                        </div>
+                    </div>
+                    <div class="project-item" data-aos="fade-left" data-aos-delay="100">
+                        <div class="project-icon"><i class="fas fa-conveyor-belt"></i></div>
+                        <div class="project-info">
+                            <h4 data-i18n="proj2_title">Automatic Conveyor System</h4>
+                            <p data-i18n="proj2_desc">ระบบสายพานลำเลียงอัตโนมัติสำหรับการจัดการวัสดุและกระบวนการผลิต</p>
+                        </div>
+                    </div>
+                    <div class="project-item" data-aos="fade-left" data-aos-delay="200">
+                        <div class="project-icon"><i class="fas fa-server"></i></div>
+                        <div class="project-info">
+                            <h4 data-i18n="proj3_title">PLC Control System Integration</h4>
+                            <p data-i18n="proj3_desc">การผสานรวมและพัฒนาระบบควบคุม PLC สำหรับเครื่องจักรอุตสาหกรรม</p>
+                        </div>
+                    </div>
+                    <div class="project-item" data-aos="fade-left" data-aos-delay="300">
+                        <div class="project-icon"><i class="fas fa-tools"></i></div>
+                        <div class="project-info">
+                            <h4 data-i18n="proj4_title">Machine Control System Upgrade</h4>
+                            <p data-i18n="proj4_desc">
+                                การอัปเกรดและปรับปรุงระบบควบคุมเครื่องจักรเพื่อเพิ่มความน่าเชื่อถือและประสิทธิภาพ</p>
+                        </div>
+                    </div>
+                    <div class="project-item" data-aos="fade-left" data-aos-delay="400">
+                        <div class="project-icon"><i class="fas fa-eye"></i></div>
+                        <div class="project-info">
+                            <h4 data-i18n="proj5_title">Automation Vision Systems</h4>
+                            <p data-i18n="proj5_desc">ระบบ Machine Vision สำหรับการตรวจสอบคุณภาพ ควบคุมคุณภาพ
+                                และตรวจจับอัตโนมัติ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="projects-quote">
+                <p data-i18n="projects_quote">เราออกแบบและติดตั้งระบบอัตโนมัติที่ช่วยปรับปรุงประสิทธิภาพการผลิต
+                    ลดเวลาหยุดเครื่อง และเพิ่มความน่าเชื่อถือในการดำเนินงาน</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners / Brands -->
+    <section class="partners" id="partners">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="partners_tag">พาร์ทเนอร์</span>
+                <h2 class="section-title" data-i18n="partners_title">Robot & PLC Partners</h2>
+                <p class="section-subtitle" data-i18n="partners_subtitle">เราทำงานร่วมกับแบรนด์หุ่นยนต์และ PLC
+                    ชั้นนำระดับโลก</p>
+            </div>
+            <!-- Robot Brands Marquee -->
+            <div class="partners-section">
+                <h3 class="partners-category"><i class="fas fa-robot"></i> <span data-i18n="partners_robots">Robot
+                        Brands</span></h3>
+                <div class="marquee-wrapper">
+                    <div class="marquee-fade marquee-fade-left"></div>
+                    <div class="marquee-fade marquee-fade-right"></div>
+                    <div class="marquee-track marquee-left">
+                        <div class="marquee-content">
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>ABB</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>FANUC</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>KUKA</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>YASKAWA</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>Mitsubishi</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>Kawasaki</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>Universal Robots</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>Epson</span></div>
+                        </div>
+                        <!-- Duplicate for seamless loop -->
+                        <div class="marquee-content">
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>ABB</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>FANUC</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>KUKA</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>YASKAWA</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>Mitsubishi</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>Kawasaki</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>Universal Robots</span></div>
+                            <div class="brand-card"><i class="fas fa-robot"></i><span>Epson</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- PLC Brands Marquee (reverse direction) -->
+            <div class="partners-section">
+                <h3 class="partners-category"><i class="fas fa-microchip"></i> <span data-i18n="partners_plc">PLC
+                        Brands</span></h3>
+                <div class="marquee-wrapper">
+                    <div class="marquee-fade marquee-fade-left"></div>
+                    <div class="marquee-fade marquee-fade-right"></div>
+                    <div class="marquee-track marquee-right">
+                        <div class="marquee-content">
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Siemens</span></div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Allen Bradley</span></div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Omron</span></div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Mitsubishi Electric</span>
+                            </div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Schneider Electric</span>
+                            </div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Beckhoff</span></div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Keyence</span></div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Delta</span></div>
+                        </div>
+                        <!-- Duplicate for seamless loop -->
+                        <div class="marquee-content">
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Siemens</span></div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Allen Bradley</span></div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Omron</span></div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Mitsubishi Electric</span>
+                            </div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Schneider Electric</span>
+                            </div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Beckhoff</span></div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Keyence</span></div>
+                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Delta</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="contact_tag">ติดต่อเรา</span>
+                <h2 class="section-title" data-i18n="contact_title">GET IN TOUCH</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-detail">
+                            <h4 data-i18n="contact_phone_label">โทรศัพท์</h4>
+                            <p><a href="tel:090-929-1402">090-929-1402</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-globe"></i></div>
+                        <div class="contact-detail">
+                            <h4 data-i18n="contact_website_label">เว็บไซต์</h4>
+                            <p><a href="https://www.ttcinnotech.com" target="_blank">www.ttcinnotech.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-detail">
+                            <h4 data-i18n="contact_email_label">อีเมล</h4>
+                            <p><a href="mailto:tawatpkt.ttcinnotech@gmail.com">tawatpkt.ttcinnotech@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-detail">
+                            <h4 data-i18n="contact_address_label">ที่อยู่</h4>
+                            <p data-i18n="contact_address1">307/58 Moo 3, Bowin, Sriracha, Chonburi 20230</p>
+                            <p data-i18n="contact_address2">307/58 หมู่ที่ 3 ตำบลบ่อวิน อำเภอศรีราชา จังหวัดชลบุรี 20230
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.0!2d100.82!3d13.04!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDAyJzI0LjAiTiAxMDDCsDQ5JzEyLjAiRQ!5e0!3m2!1sth!2sth!4v1600000000000"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="TTC Innotech Location"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/ttc_logo.png" alt="TTC Innotech">
+                        <div>
+                            <span class="logo-main">TTC INNOTECH</span>
+                            <span class="logo-sub">ENGINEERING</span>
+                        </div>
+                    </div>
+                    <p data-i18n="footer_desc">One Stop Solution Provider สำหรับระบบอัตโนมัติในอุตสาหกรรม หุ่นยนต์ ระบบ
+                        PLC และโซลูชันการผลิต</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_quick_links">ลิงก์ด่วน</h4>
+                    <ul>
+                        <li><a href="#home" data-i18n="nav_home">หน้าแรก</a></li>
+                        <li><a href="#about" data-i18n="nav_about">เกี่ยวกับเรา</a></li>
+                        <li><a href="#services" data-i18n="nav_services">บริการ</a></li>
+                        <li><a href="#projects" data-i18n="nav_projects">ผลงาน</a></li>
+                        <li><a href="#contact" data-i18n="nav_contact">ติดต่อ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services-list">
+                    <h4 data-i18n="footer_services">บริการ</h4>
+                    <ul>
+                        <li data-i18n="svc1_title">Automotive and EV Solutions</li>
+                        <li data-i18n="svc2_title">Complete End of Lines Solution</li>
+                        <li data-i18n="svc3_title">Robot Application</li>
+                        <li data-i18n="svc4_title">Vision Solutions</li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 data-i18n="footer_contact_us">ติดต่อเรา</h4>
+                    <p><i class="fas fa-phone-alt"></i> 090-929-1402</p>
+                    <p><i class="fas fa-envelope"></i> tawatpkt.ttcinnotech@gmail.com</p>
+                    <p><i class="fas fa-globe"></i> www.ttcinnotech.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TTC INNOTECH ENGINEERING. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
