@@ -1238,16 +1238,18 @@ section {
         position: fixed;
         top: 0;
         right: -100%;
-        width: 80%;
-        max-width: 320px;
+        width: 85%;
+        max-width: 360px;
         height: 100vh;
-        background: var(--white);
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
         flex-direction: column;
-        padding: 100px 24px 40px;
-        transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-        box-shadow: -10px 0 40px rgba(0,0,0,0.15);
+        padding: 120px 30px 40px;
+        transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        box-shadow: -15px 0 50px rgba(0,0,0,0.1);
         align-items: stretch;
-        gap: 0;
+        gap: 8px;
     }
     
     .nav-menu.open {
@@ -1255,9 +1257,21 @@ section {
     }
     
     .nav-link {
-        padding: 14px 16px;
-        font-size: 1rem;
-        border-bottom: 1px solid rgba(0,0,0,0.05);
+        display: block;
+        width: 100%;
+        padding: 16px 24px;
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--dark-gray);
+        border-radius: var(--radius-md);
+        transition: var(--transition);
+        border-bottom: none;
+    }
+    
+    .nav-link:hover, .nav-link:active {
+        background: rgba(227, 6, 19, 0.08);
+        color: var(--red-primary);
+        padding-left: 32px;
     }
     
     .hamburger {
