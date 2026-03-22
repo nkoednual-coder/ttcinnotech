@@ -13,19 +13,16 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+Thai:wght@300;400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
     <!-- Navbar -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#home" class="nav-logo">
-                <img src="images/ttc_logo.png" alt="TTC Innotech Logo" class="logo-img">
-                <div class="logo-text">
-                    <span class="logo-main">TTC INNOTECH</span>
-                    <span class="logo-sub">ENGINEERING</span>
-                </div>
+            <a href="#home" class="nav-brand-text">
+                <span class="brand-t1">TTC INNOTECH</span>
+                <span class="brand-t2">ENGINEERING</span>
             </a>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#home" class="nav-link" data-i18n="nav_home">หน้าแรก</a></li>
@@ -52,7 +49,7 @@
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-overlay"></div>
-        <img src="images/hero_banner.png" alt="Industrial Automation" class="hero-bg">
+        <img src="assets/images/hero_banner.png" alt="Industrial Automation" class="hero-bg">
         <div class="hero-content">
             <div class="hero-badge" data-i18n="hero_badge">ONE STOP SOLUTION PROVIDER</div>
             <h1 class="hero-title">TTC INNOTECH<br><span>ENGINEERING</span></h1>
@@ -83,7 +80,7 @@
             </div>
             <div class="about-grid">
                 <div class="about-image">
-                    <img src="images/about_us.png" alt="TTC Innotech Team">
+                    <img src="assets/images/about_us.png" alt="TTC Innotech Team">
                 </div>
                 <div class="about-stats">
                     <div class="stat-card">
@@ -184,7 +181,7 @@
                 <!-- Automotive & EV -->
                 <div class="service-card" data-aos="fade-up">
                     <div class="service-img">
-                        <img src="images/automotive_solutions.png" alt="Automotive & EV Solutions">
+                        <img src="assets/images/automotive_solutions.png" alt="Automotive & EV Solutions">
                         <div class="service-img-overlay">
                             <span data-i18n="svc1_overlay">Automotive and EV Solutions</span>
                         </div>
@@ -203,7 +200,7 @@
                 <!-- End of Line -->
                 <div class="service-card" data-aos="fade-up" data-aos-delay="100">
                     <div class="service-img">
-                        <img src="images/endofline_solutions.png" alt="End of Lines Solution">
+                        <img src="assets/images/endofline_solutions.png" alt="End of Lines Solution">
                         <div class="service-img-overlay">
                             <span data-i18n="svc2_overlay">Complete End of Lines Solution</span>
                         </div>
@@ -223,7 +220,7 @@
                 <!-- Robot Application -->
                 <div class="service-card" data-aos="fade-up" data-aos-delay="200">
                     <div class="service-img">
-                        <img src="images/robot_application.png" alt="Robot Application">
+                        <img src="assets/images/robot_application.png" alt="Robot Application">
                         <div class="service-img-overlay">
                             <span data-i18n="svc3_overlay">Robot Application</span>
                         </div>
@@ -243,7 +240,7 @@
                 <!-- Vision Solutions -->
                 <div class="service-card" data-aos="fade-up" data-aos-delay="300">
                     <div class="service-img">
-                        <img src="images/vision_solutions.png" alt="Vision Solutions">
+                        <img src="assets/images/vision_solutions.png" alt="Vision Solutions">
                         <div class="service-img-overlay">
                             <span data-i18n="svc4_overlay">Vision Solutions</span>
                         </div>
@@ -273,7 +270,7 @@
             </div>
             <div class="projects-content">
                 <div class="projects-image">
-                    <img src="images/project_experience.png" alt="Project Experience">
+                    <img src="assets/images/project_experience.png" alt="Project Experience">
                 </div>
                 <div class="projects-list">
                     <div class="project-item" data-aos="fade-left">
@@ -285,7 +282,7 @@
                         </div>
                     </div>
                     <div class="project-item" data-aos="fade-left" data-aos-delay="100">
-                        <div class="project-icon"><i class="fas fa-conveyor-belt"></i></div>
+                        <div class="project-icon"><i class="fas fa-boxes"></i></div>
                         <div class="project-info">
                             <h4 data-i18n="proj2_title">Automatic Conveyor System</h4>
                             <p data-i18n="proj2_desc">ระบบสายพานลำเลียงอัตโนมัติสำหรับการจัดการวัสดุและกระบวนการผลิต</p>
@@ -332,70 +329,66 @@
                 <p class="section-subtitle" data-i18n="partners_subtitle">เราทำงานร่วมกับแบรนด์หุ่นยนต์และ PLC
                     ชั้นนำระดับโลก</p>
             </div>
-            <!-- Robot Brands Marquee -->
-            <div class="partners-section">
+            <!-- Robot Brands -->
+            <div class="partners-section" data-aos="fade-up">
                 <h3 class="partners-category"><i class="fas fa-robot"></i> <span data-i18n="partners_robots">Robot
                         Brands</span></h3>
-                <div class="marquee-wrapper">
-                    <div class="marquee-fade marquee-fade-left"></div>
-                    <div class="marquee-fade marquee-fade-right"></div>
-                    <div class="marquee-track marquee-left">
-                        <div class="marquee-content">
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>ABB</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>FANUC</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>KUKA</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>YASKAWA</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>Mitsubishi</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>Kawasaki</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>Universal Robots</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>Epson</span></div>
+                <div class="modern-marquee-wrapper">
+                    <div class="modern-marquee-fade fade-left"></div>
+                    <div class="modern-marquee-fade fade-right"></div>
+                    <div class="modern-marquee-track marquee-scroll-left">
+                        <div class="modern-marquee-content">
+                            <div class="modern-brand-card"><span>ABB</span></div>
+                            <div class="modern-brand-card"><span>FANUC</span></div>
+                            <div class="modern-brand-card"><span>KUKA</span></div>
+                            <div class="modern-brand-card"><span>YASKAWA</span></div>
+                            <div class="modern-brand-card"><span>Mitsubishi</span></div>
+                            <div class="modern-brand-card"><span>Kawasaki</span></div>
+                            <div class="modern-brand-card"><span>Universal Robots</span></div>
+                            <div class="modern-brand-card"><span>Epson</span></div>
                         </div>
                         <!-- Duplicate for seamless loop -->
-                        <div class="marquee-content">
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>ABB</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>FANUC</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>KUKA</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>YASKAWA</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>Mitsubishi</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>Kawasaki</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>Universal Robots</span></div>
-                            <div class="brand-card"><i class="fas fa-robot"></i><span>Epson</span></div>
+                        <div class="modern-marquee-content">
+                            <div class="modern-brand-card"><span>ABB</span></div>
+                            <div class="modern-brand-card"><span>FANUC</span></div>
+                            <div class="modern-brand-card"><span>KUKA</span></div>
+                            <div class="modern-brand-card"><span>YASKAWA</span></div>
+                            <div class="modern-brand-card"><span>Mitsubishi</span></div>
+                            <div class="modern-brand-card"><span>Kawasaki</span></div>
+                            <div class="modern-brand-card"><span>Universal Robots</span></div>
+                            <div class="modern-brand-card"><span>Epson</span></div>
                         </div>
                     </div>
                 </div>
             </div>
-            <!-- PLC Brands Marquee (reverse direction) -->
-            <div class="partners-section">
+            <!-- PLC Brands -->
+            <div class="partners-section" data-aos="fade-up" data-aos-delay="100">
                 <h3 class="partners-category"><i class="fas fa-microchip"></i> <span data-i18n="partners_plc">PLC
                         Brands</span></h3>
-                <div class="marquee-wrapper">
-                    <div class="marquee-fade marquee-fade-left"></div>
-                    <div class="marquee-fade marquee-fade-right"></div>
-                    <div class="marquee-track marquee-right">
-                        <div class="marquee-content">
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Siemens</span></div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Allen Bradley</span></div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Omron</span></div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Mitsubishi Electric</span>
-                            </div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Schneider Electric</span>
-                            </div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Beckhoff</span></div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Keyence</span></div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Delta</span></div>
+                <div class="modern-marquee-wrapper">
+                    <div class="modern-marquee-fade fade-left"></div>
+                    <div class="modern-marquee-fade fade-right"></div>
+                    <div class="modern-marquee-track marquee-scroll-right">
+                        <div class="modern-marquee-content">
+                            <div class="modern-brand-card"><span>Siemens</span></div>
+                            <div class="modern-brand-card"><span>Allen Bradley</span></div>
+                            <div class="modern-brand-card"><span>Omron</span></div>
+                            <div class="modern-brand-card"><span>Mitsubishi Electric</span></div>
+                            <div class="modern-brand-card"><span>Schneider Electric</span></div>
+                            <div class="modern-brand-card"><span>Beckhoff</span></div>
+                            <div class="modern-brand-card"><span>Keyence</span></div>
+                            <div class="modern-brand-card"><span>Delta</span></div>
                         </div>
                         <!-- Duplicate for seamless loop -->
-                        <div class="marquee-content">
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Siemens</span></div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Allen Bradley</span></div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Omron</span></div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Mitsubishi Electric</span>
-                            </div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Schneider Electric</span>
-                            </div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Beckhoff</span></div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Keyence</span></div>
-                            <div class="brand-card"><i class="fas fa-microchip"></i><span>Delta</span></div>
+                        <div class="modern-marquee-content">
+                            <div class="modern-brand-card"><span>Siemens</span></div>
+                            <div class="modern-brand-card"><span>Allen Bradley</span></div>
+                            <div class="modern-brand-card"><span>Omron</span></div>
+                            <div class="modern-brand-card"><span>Mitsubishi Electric</span></div>
+                            <div class="modern-brand-card"><span>Schneider Electric</span></div>
+                            <div class="modern-brand-card"><span>Beckhoff</span></div>
+                            <div class="modern-brand-card"><span>Keyence</span></div>
+                            <div class="modern-brand-card"><span>Delta</span></div>
                         </div>
                     </div>
                 </div>
@@ -458,18 +451,16 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <div class="footer-logo">
-                        <img src="images/ttc_logo.png" alt="TTC Innotech">
-                        <div>
-                            <span class="logo-main">TTC INNOTECH</span>
-                            <span class="logo-sub">ENGINEERING</span>
-                        </div>
-                    </div>
-                    <p data-i18n="footer_desc">One Stop Solution Provider สำหรับระบบอัตโนมัติในอุตสาหกรรม หุ่นยนต์ ระบบ
+                    <a href="#home" class="footer-brand-text">
+                        <span class="brand-t1">TTC INNOTECH</span>
+                        <span class="brand-t2">ENGINEERING</span>
+                    </a>
+                    <p data-i18n="footer_desc" class="mt-3">One Stop Solution Provider สำหรับระบบอัตโนมัติในอุตสาหกรรม
+                        หุ่นยนต์ ระบบ
                         PLC และโซลูชันการผลิต</p>
                 </div>
                 <div class="footer-links">
-                    <h4 data-i18n="footer_quick_links">ลิงก์ด่วน</h4>
+                    <h4 data-i18n="footer_quick_links">ลิงค์ด่วน</h4>
                     <ul>
                         <li><a href="#home" data-i18n="nav_home">หน้าแรก</a></li>
                         <li><a href="#about" data-i18n="nav_about">เกี่ยวกับเรา</a></li>
@@ -495,7 +486,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 TTC INNOTECH ENGINEERING. All Rights Reserved.</p>
+                <p>&copy; 2026 <span class="text-red">TTC INNOTECH ENGINEERING</span>. All Rights Reserved.</p>
             </div>
         </div>
     </footer>
@@ -505,7 +496,7 @@
         <i class="fas fa-arrow-up"></i>
     </button>
 
-    <script src="script.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>
